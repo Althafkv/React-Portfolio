@@ -5,19 +5,10 @@ function Darkmode() {
   const [isDark, setIsDark] = useState(false);
 
   useEffect(() => {
-    const storedTheme = localStorage.getItem("theme");
-    const prefersDark = window.matchMedia(
-      "(prefers-color-scheme: dark)"
-    ).matches;
-    const defaultDark = storedTheme === "dark" || (!storedTheme && prefersDark);
-
-    setIsDark(defaultDark);
-
-    if (defaultDark) {
-      setDark();
-    } else {
-      setLight();
-    }
+    // ✅ Always start in light mode
+    localStorage.setItem("theme", "light");
+    document.documentElement.setAttribute("data-theme", "light");
+    setIsDark(false);
   }, []);
 
   const setDark = () => {

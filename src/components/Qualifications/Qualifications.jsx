@@ -27,6 +27,13 @@ function Qualification() {
 
   const experienceData = [
     {
+      title: "Freelance Work",
+      subtitle: "Fiverr & Upwork",
+      period: "2025",
+      description:
+        "Built and optimized websites for clients through Upwork, Fiverr, and direct contracts.",
+    },
+    {
       title: "Software Engineer",
       subtitle: "Luminar Technolab",
       period: "2023 - 2024",

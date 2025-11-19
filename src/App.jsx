@@ -1,4 +1,6 @@
+import { useEffect } from "react";
 import About from "./components/About/About";
+import Chatbot from "./components/Chatbot/Chatbot";
 import Contact from "./components/Contact/Contact";
 import Footer from "./components/Footer/Footer";
 import Header from "./components/Header/Header";
@@ -9,6 +11,10 @@ import Skills from "./components/Skills/Skills";
 import Work from "./components/Work/Work";
 
 function App() {
+    useEffect(() => {
+    window.scrollTo(0, 0);
+  }, []);
+
   return (
     <>
       <Header />
@@ -21,6 +27,7 @@ function App() {
         <Contact />
       </div>
       <Footer />
+      <Chatbot />
       <Scrollup />
     </>
   );

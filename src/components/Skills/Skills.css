@@ -142,12 +142,15 @@
   border-radius: 0.75rem;
   transition: all 0.3s ease;
   position: relative;
+  cursor: pointer;
+  background: rgba(255, 255, 255, 0.02); /* normal background */
 }
 
 .skills-data:hover {
-  background: rgba(0, 127, 115, 0.05);
+  background: linear-gradient(135deg, #e0f7fa, #b2ebf2);
   transform: translateX(8px);
 }
+
 
 .skills .bx-badge-check {
   font-size: 1.1rem;
@@ -162,7 +165,7 @@
 
 .skills-name {
   font-size: var(--normal-font-size);
-  font-weight: var(--font-medium);
+  font-weight: bold;
   line-height: 18px;
   color: var(--title-color);
   margin-bottom: 0.25rem;

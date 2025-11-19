@@ -1,10 +1,25 @@
 import React from "react";
 import "./Footer.css";
 import { FaInstagramSquare, FaLinkedin, FaGithub } from "react-icons/fa";
+import Particles from "../Particles/Particles";
 
 function Footer() {
   return (
     <footer className="footer">
+      {/* Particles as background */}
+      <div className="footer-particles">
+        <Particles
+          particleColors={["#ffffff", "#ffffff"]}
+          particleCount={100}
+          particleSpread={10}
+          speed={0.1}
+          particleBaseSize={80}
+          moveParticlesOnHover={true}
+          alphaParticles={false}
+          disableRotation={false}
+        />
+      </div>
+
       <div className="footer-container container">
         <h1 className="footer-title" style={{ color: "#007F73" }}>
           Portfolio.
@@ -16,19 +31,28 @@ function Footer() {
               About
             </a>
           </li>
-
           <li>
             <a href="#contact" className="footer-link">
               Contact
             </a>
           </li>
-
           <li>
             <a href="#skills" className="footer-link">
               Skills
             </a>
           </li>
         </ul>
+
+        <div className="takequiz">
+          <a
+            href="https://quizworldreact.netlify.app/"
+            target="_blank"
+            rel="noreferrer"
+            className="quizbtn"
+          >
+            Take a Quiz
+          </a>
+        </div>
 
         <div className="footer-social">
           <a
@@ -40,7 +64,6 @@ function Footer() {
           >
             <FaInstagramSquare />
           </a>
-
           <a
             style={{ backgroundColor: "#007F73" }}
             href="https://www.linkedin.com/in/althafkv"
@@ -49,9 +72,7 @@ function Footer() {
             rel="noreferrer"
           >
             <FaLinkedin />
-
           </a>
-
           <a
             style={{ backgroundColor: "#007F73" }}
             href="https://github.com/Althafkv"

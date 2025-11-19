@@ -6,6 +6,7 @@ import gallery from "../assets/gall.png";
 import bmi from "../assets/bmireal.png";
 import mini from "../assets/minigamereal.png";
 import gym from "../assets/gymapp.png";
+import chat from "../assets/chat.png";
 
 const Works = () => {
   const [currentIndex, setCurrentIndex] = useState(0);
@@ -28,7 +29,8 @@ const Works = () => {
     {
       id: 2,
       title: "Sky Real - Mern",
-      description: "Sky Real is a responsive hotel booking website built with React, designed to help users discover and book hotels with ease.",
+      description:
+        "Sky Real is a responsive hotel booking website built with React, designed to help users discover and book hotels with ease.",
       image: sky,
       technologies: ["React", "Node.js", "Express", "MongoDB"],
       liveUrl: "https://sky-real-mern.vercel.app/",
@@ -37,6 +39,17 @@ const Works = () => {
     },
     {
       id: 3,
+      title: "Roxi Chat Application",
+      description:
+        "Roxi Chat is a real-time messaging app built with the MERN stack and Socket.io. It features instant message updates, typing indicators, and a clean, responsive interface. The project helped me strengthen my skills in real-time communication and full-stack development.",
+      image: chat,
+      technologies: ["React", "Node.js", "Express", "MongoDB", "Socket.io"],
+      liveUrl: "https://roxi-chat.onrender.com/login",
+      githubUrl: "https://github.com/Althafkv/Roxi-Chat.git",
+      category: "app",
+    },
+    {
+      id: 4,
       title: "Portfolio",
       description:
         "A modern, responsive portfolio website built with React to showcase my projects, skills, and professional background. Designed with a clean and intuitive UI, this site highlights my expertise in front-end development.",
@@ -47,18 +60,25 @@ const Works = () => {
       category: "web",
     },
     {
-      id: 4,
+      id: 5,
       title: "Gallery App",
       description:
         "A dynamic image gallery application built with React that allows users to upload, store, and view their photos in an organized, visually appealing interface.",
       image: gallery,
-      technologies: ["React Js", "Express Js", "Node Js", "MongoDB", "Cloudinary", "Tailwind CSS"],
+      technologies: [
+        "React Js",
+        "Express Js",
+        "Node Js",
+        "MongoDB",
+        "Cloudinary",
+        "Tailwind CSS",
+      ],
       liveUrl: "https://wiz-gallery-react.netlify.app/",
       githubUrl: "https://github.com/Althafkv/Gallery-App",
       category: "dashboard",
     },
     {
-      id: 5,
+      id: 6,
       title: "BMI React",
       description:
         "A responsive BMI (Body Mass Index) calculator web app that allows users to quickly determine their BMI by entering their height and weight.",
@@ -69,7 +89,7 @@ const Works = () => {
       category: "dashboard",
     },
     {
-      id: 6,
+      id: 7,
       title: "Minigame using Js",
       description:
         "A fun, browser-based mini-game built with vanilla JavaScript, showcasing my ability to create engaging, interactive experiences with clean code and creative design.",
@@ -80,7 +100,7 @@ const Works = () => {
       category: "dashboard",
     },
     {
-      id: 7,
+      id: 8,
       title: "Gym App",
       description:
         "A dynamic fitness application designed to help users plan, track, and optimize their workouts. Built with React.js, this app demonstrates my ability to create interactive, data-driven interfaces with modern front-end technologies.",
