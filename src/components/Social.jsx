@@ -1,4 +1,3 @@
-import React from "react";
 import { FaLinkedin, FaGithub, FaInstagramSquare  } from "react-icons/fa";
 
 function Social() {

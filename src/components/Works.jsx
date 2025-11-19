@@ -1,4 +1,4 @@
-import React, { useState, useEffect } from "react";
+import { useState, useEffect } from "react";
 import ecom from "../assets/blissreal.png";
 import sky from "../assets/skky.png";
 import port from "../assets/ssss.png";

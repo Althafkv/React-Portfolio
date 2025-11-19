@@ -1,5 +1,3 @@
-import React from "react";
-
 function Workitems({ item }) {
   return (
     <div className="work-card" key={item.id}>

@@ -1,4 +1,3 @@
-import React from "react";
 import "./About.css";
 import AboutImg from "../../assets/About3.jpg";
 import CV from "../../assets/Althaf React.pdf";

@@ -1,4 +1,3 @@
-import React from "react";
 import "./Footer.css";
 import { FaInstagramSquare, FaLinkedin, FaGithub } from "react-icons/fa";
 import Particles from "../Particles/Particles";

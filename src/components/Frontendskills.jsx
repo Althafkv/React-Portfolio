@@ -1,4 +1,3 @@
-import React from "react";
 import { LuBadgeCheck } from "react-icons/lu";
 import { MdNotes } from "react-icons/md";
 

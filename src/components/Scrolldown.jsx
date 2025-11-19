@@ -1,5 +1,3 @@
-import React from "react";
-
 function Scrolldown() {
   return (
     <div className="home-scroll">

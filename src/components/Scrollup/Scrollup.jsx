@@ -1,4 +1,3 @@
-import React from "react";
 import "./Scrollup.css";
 import { IoIosArrowUp } from "react-icons/io";
 
